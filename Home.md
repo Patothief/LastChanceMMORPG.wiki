@@ -1,16 +1,12 @@
-Welcome to the LastChanceMMORPG wiki!
+# Welcome to the LastChanceMMORPG wiki!
 
-player creation:
-- name
-- sex
-- color
-- characteristics (point based)
-	- height
-	- weight
-	- education
 
-TABLES:
------------------------------------------
+
+# Tables
+
+game_state:
+- state: preparing, started
+- next_date (server reset or asteroid hit)
 
 player:
 - name
@@ -26,18 +22,45 @@ player:
 - actions 
 - inventory 
 	- resources
+- rocket_id
 - rocket_role (0 - not assigned, 1 - participant, 2 - engineer, 3 - pilot, 4 - commander)
-	
-rocket_role:
 
+rocket_type:
+- id
+- name
+- metals_required
+- max_fuel
+- max_crew
+- max_cargo
+- launch_fuel
 
-resources:
+rocket:
+- id
+- name
+- rocket_type_id
+- fuel
+- food
+- weapons
+- state: building, loading, launched, landed
+
+# Details
+
+## Player creation:
+- name
+- sex
+- color
+- characteristics (point based)
+	- height
+	- weight
+	- education
+
+## Resources:
 - fuel
 - food (heals)
 - metal
 - weapons
 
-rocket roles:
+## Rocket roles:
 - lvl 4: one who build rocket site, all permisions
 - lvl 3: all except disband, launch and land
 - lvl 2: lvl 2 except promote, demote, kick, unload
@@ -49,14 +72,17 @@ rocket roles:
 - lvl 4: + launch, land, disband
 
 
-pages:
-- shelter
+# UI pages
+
+**While on Earth**
+
+## Shelter
 	- show story
 	- show hall of fame (rockets successfully landed; with crew)
 	- show/manage inventory, drop items
 	- button to go to search page
 	- button to go to rocket page
-- search
+## Search
 	- show health
 	- show actions remaining
 	- search
@@ -68,7 +94,7 @@ pages:
 	- button to go to rockets page
 	- button to go to shelter page
 	
-- rocket
+## Rocket
 	- show status (no rocket, building, loading)
 	- if not joined: allow to create new site for 100 metal (name rocket) and list all other sites allowing join request
 	- if joined: 
@@ -83,10 +109,9 @@ pages:
 	- button to go to search page
 	- button to go to shelter page
 
-when is space:
------------------------------------------
-pages:
-- bridge
+**when is space**
+
+## Bridge
 	- fuel remaining
 	- scan (mostly finds nothing)
 		- can find new planets (small chance)
@@ -94,6 +119,6 @@ pages:
 		- can find resources
 		- can find enemy
 	- show chat (with log)
-- cargo
+## Cargo
 	- jettison cargo
 	- eat food (heals)
