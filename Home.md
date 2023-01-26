@@ -61,10 +61,13 @@ rocket:
 - weapons
 
 ## Rocket roles
+
 - lvl 4: one who build rocket site, all permisions
 - lvl 3: all except disband, launch and land
 - lvl 2: lvl 2 except promote, demote, kick, unload
 - lvl 1: lvl 3 except accept
+
+***
 
 - lvl 1: build, load
 - lvl 2: + accept
