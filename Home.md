@@ -158,8 +158,8 @@ hall_of_fame:
 			- can launch with threshold fuel, but excess fuel is used for further travel
 		- members management, accept, propote, demote, kick (role dependant)
 		- disband site (role dependant)
+		- leave rocket (role dependant, all except commander)
 		- show chat (with log (log is full line), who did what)
-		
 	- button to go to search page
 	- button to go to shelter page
 
