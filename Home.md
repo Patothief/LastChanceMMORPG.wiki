@@ -1,5 +1,15 @@
 # Welcome to the LastChanceMMORPG wiki!
 
+Small roguelike text-based team-based browser MMORPG.
+This is a one-man hobby project.
+
+Huge asteroid is approaching Earth and players need to unite and build a rocket, fuel it, load it with cargo and launch into space. Players have 10 real-time days to do so and everyone and everything still on Earth after that time will be destroyed.
+
+Players who did manage to launch into space have a maximum of 7 real-time days to find a habitable planet and land on it. Those who succeed will be remembered in the Hall of fame. Eventually all rockets will run out of fuel and game will end, leaving some unfortunate souls to float in space forever.
+
+Players will be able to build rocket launch pad, build rocket (different typed), load it with cargo and team up with other players. Once ready, they can launch into space and search for new home.
+
+
 # Details
 
 ## Game flow
@@ -159,7 +169,7 @@ hall_of_fame:
 	- fuel remaining
 	- scan (mostly finds nothing)
 		- can find new planets (small chance)
-			- if land, game successfull end -> hall of fame
+			- if land, game successfully end -> hall of fame
 		- can find resources (except fuel)
 		- can find enemy
 	- show chat (with log)
