@@ -5,12 +5,14 @@
 ## Game flow
 
 Game is initially in state "ended":
-- short period after the game end and before start
+- short period after the game end and before start (2 days)
 - also initial state of the game
 - registration is not possible, unregistered players can only see start date
-- registered players can log in and see game results
+- registered players can log in and see game results (all rockets with members)
 - start/wipe date is set in db
-- one-time event is set in db to start date when tables "player" and "rocket" are wiped
+- one-time event is set in db to start date when:
+    - tables "player", "rocket" and "chat" are wiped
+    - new one-time event is created for asteroid hit
 
 Pre-apocalypse (start/wipe):
 - 10 days before the asteroid hit
@@ -18,6 +20,8 @@ Pre-apocalypse (start/wipe):
 - registrations are open
 - asteroid hit date is set in db
 - players can act on Earth or launch rocket and continue in space
+- one-time event is set in db to asteroid hit date when:
+    - new one-time event is created for end date
 
 Post-apocalypse (asteroid hit):
 - there is no Earth any more
@@ -27,6 +31,9 @@ Post-apocalypse (asteroid hit):
 - everyone can see end date
 - registration is not possible, unregistered players can only see end date
 - rockets who land on planet, end up in hall of fame
+- one-time event is set in db to asteroid hit date when:
+    - new one-time event is created for start date
+
 
 ## Player creation
 - name
@@ -97,6 +104,12 @@ rocket:
 - food
 - weapons
 - state: building, loading, launched, landed
+
+chat:
+- id
+- rocket_id
+- player
+- message
 
 hall_of_fame:
 - id
