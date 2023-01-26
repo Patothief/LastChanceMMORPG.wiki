@@ -45,7 +45,7 @@ rocket:
 
 # Details
 
-## Player creation:
+## Player creation
 - name
 - sex
 - color
@@ -54,13 +54,13 @@ rocket:
 	- weight
 	- education
 
-## Resources:
+## Resources
 - fuel
 - food (heals)
 - metal
 - weapons
 
-## Rocket roles:
+## Rocket roles
 - lvl 4: one who build rocket site, all permisions
 - lvl 3: all except disband, launch and land
 - lvl 2: lvl 2 except promote, demote, kick, unload
