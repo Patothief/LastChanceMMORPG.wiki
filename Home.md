@@ -7,7 +7,7 @@ Huge asteroid is approaching Earth and players need to unite and build a rocket,
 
 Players who did manage to launch into space have a maximum of 7 real-time days to find a habitable planet and land on it. Those who succeed will be remembered in the Hall of fame. Eventually all rockets will run out of fuel and game will end, leaving some unfortunate souls to float in space forever.
 
-Players will be able to build rocket launch pad, build rocket (different typed), load it with cargo and team up with other players. Once ready, they can launch into space and search for new home.
+Players will be able to build rocket launch pad, build rocket (different types), load it with cargo and team up with other players. Once ready, they can launch into space and search for new home.
 
 
 # Details
