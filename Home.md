@@ -1,12 +1,67 @@
 # Welcome to the LastChanceMMORPG wiki!
 
+# Details
 
+## Game flow
+
+Game is initially in state "ended":
+- short period after the game end and before start
+- also initial state of the game
+- registration is not possible, unregistered players can only see start date
+- registered players can log in and see game results
+- start/wipe date is set in db
+- one-time event is set in db to start date when tables "player" and "rocket" are wiped
+
+Pre-apocalypse (start/wipe):
+- 10 days before the asteroid hit
+- everyone can see asteroid hit date
+- registrations are open
+- asteroid hit date is set in db
+- players can act on Earth or launch rocket and continue in space
+
+Post-apocalypse (asteroid hit):
+- there is no Earth any more
+- players who did not manage to escape are dead and rockets destroyed
+- 7 days before everyone runs out of fuel
+- end date is set in db
+- everyone can see end date
+- registration is not possible, unregistered players can only see end date
+- rockets who land on planet, end up in hall of fame
+
+## Player creation
+- name
+- sex
+- color
+- characteristics (point based)
+	- height
+	- weight
+	- education
+
+## Resources
+- fuel
+- food (heals)
+- metal
+- weapons
+
+## Rocket roles
+
+- lvl 4: one who build rocket site, all permisions
+- lvl 3: all except disband, launch and land
+- lvl 2: lvl 2 except promote, demote, kick, unload
+- lvl 1: lvl 3 except accept
+
+***
+
+- lvl 1: build, load
+- lvl 2: + accept
+- lvl 3: + promote, demote, kick, unload
+- lvl 4: + launch, land, disband
 
 # Tables
 
 game_state:
-- state: preparing, started
-- next_date (server reset or asteroid hit)
+- state: pre-apocalypse, post-apocalypse, ended
+- next_date (server reset, asteroid hit, end)
 
 player:
 - name
@@ -43,37 +98,10 @@ rocket:
 - weapons
 - state: building, loading, launched, landed
 
-# Details
-
-## Player creation
-- name
-- sex
-- color
-- characteristics (point based)
-	- height
-	- weight
-	- education
-
-## Resources
-- fuel
-- food (heals)
-- metal
-- weapons
-
-## Rocket roles
-
-- lvl 4: one who build rocket site, all permisions
-- lvl 3: all except disband, launch and land
-- lvl 2: lvl 2 except promote, demote, kick, unload
-- lvl 1: lvl 3 except accept
-
-***
-
-- lvl 1: build, load
-- lvl 2: + accept
-- lvl 3: + promote, demote, kick, unload
-- lvl 4: + launch, land, disband
-
+hall_of_fame:
+- id
+- description (e.g.: "Rocket Kviki landed on planet Holulu with WishFish, Robi and Juli")
+- date
 
 # UI pages
 
@@ -119,7 +147,7 @@ rocket:
 	- scan (mostly finds nothing)
 		- can find new planets (small chance)
 			- if land, game successfull end -> hall of fame
-		- can find resources
+		- can find resources (except fuel)
 		- can find enemy
 	- show chat (with log)
 ## Cargo
