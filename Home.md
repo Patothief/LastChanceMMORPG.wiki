@@ -118,15 +118,15 @@ hall_of_fame:
 
 # UI pages
 
-**While on Earth**
+## While on Earth
 
-## Shelter
+### Shelter
 	- show story
 	- show hall of fame (rockets successfully landed; with crew)
 	- show/manage inventory, drop items
 	- button to go to search page
 	- button to go to rocket page
-## Search
+### Search
 	- show health
 	- show actions remaining
 	- search
@@ -138,7 +138,7 @@ hall_of_fame:
 	- button to go to rockets page
 	- button to go to shelter page
 	
-## Rocket
+### Rocket
 	- show status (no rocket, building, loading)
 	- if not joined: allow to create new site for 100 metal (name rocket) and list all other sites allowing join request
 	- if joined: 
@@ -153,9 +153,9 @@ hall_of_fame:
 	- button to go to search page
 	- button to go to shelter page
 
-**when is space**
+## when is space
 
-## Bridge
+### Bridge
 	- fuel remaining
 	- scan (mostly finds nothing)
 		- can find new planets (small chance)
@@ -163,6 +163,6 @@ hall_of_fame:
 		- can find resources (except fuel)
 		- can find enemy
 	- show chat (with log)
-## Cargo
+### Cargo
 	- jettison cargo
 	- eat food (heals)
