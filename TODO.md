@@ -1,0 +1,10 @@
+- napraviti raketu, puniti ju, pridružiti se, lansirati ju
+- dodati sliku rakete
+- priča odvojena sa UI-ja
+- odbrojavanje do udara
+- chat (globalni i raketni)
+
+- borba na zemlji kod traženja
+- još stvari za naći
+- let
+- android app
