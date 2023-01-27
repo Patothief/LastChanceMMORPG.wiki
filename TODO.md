@@ -1,3 +1,4 @@
+- add SQLs to github
 - napraviti raketu, puniti ju, pridružiti se, lansirati ju
 - dodati sliku rakete
 - priča odvojena sa UI-ja
