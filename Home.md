@@ -93,7 +93,7 @@ player:
 - health 
 - actions 
 - inventory 
-	- resources
+- resources
 - rocket_id
 - rocket_role (0 - not assigned, 1 - participant, 2 - engineer, 3 - pilot, 4 - commander)
 
