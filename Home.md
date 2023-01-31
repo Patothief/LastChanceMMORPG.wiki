@@ -22,7 +22,7 @@ Game is initially in state "ended":
 - start/wipe date is set in db
 - one-time event is set in db to start date when:
     - tables "player", "rocket" and "chat" are wiped
-    - new one-time event is created for asteroid hit
+    - next_date=CURDATE() + INTERVAL 10 DAY + INTERVAL 21 HOUR;
 
 Pre-apocalypse (start/wipe):
 - 10 days before the asteroid hit
