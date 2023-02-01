@@ -136,7 +136,7 @@ hall_of_fame:
 	- show/manage inventory, drop items
 	- button to go to search page
 	- button to go to rocket page
-### Search
+### Wilderness
 	- show health
 	- show actions remaining
 	- search
@@ -163,7 +163,7 @@ hall_of_fame:
 	- button to go to search page
 	- button to go to shelter page
 
-## when is space
+## When is space
 
 ### Bridge
 	- fuel remaining
