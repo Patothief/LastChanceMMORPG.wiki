@@ -1,7 +1,7 @@
 # Welcome to the LastChanceMMORPG wiki!
 
-Small roguelike text-based team-based browser MMORPG.
-This is a one-man hobby project.
+Small rogue-like text-based team-based browser MMORPG.
+This is a two-man hobby project (me and my 10yo son).
 
 Huge asteroid is approaching Earth and players need to unite and build a rocket, fuel it, load it with cargo and launch into space. Players have 10 real-time days to do so and everyone and everything still on Earth after that time will be destroyed.
 
