@@ -20,9 +20,9 @@ Game is initially in state "ended":
 - registration is not possible, unregistered players can only see start date
 - registered players can log in and see game results (all rockets with members)
 - start/wipe date is set in db
-- one-time event is set in db to start date when:
+- event is set in db to start date when:
     - tables "player", "rocket" and "chat" are wiped
-    - next_date=CURDATE() + INTERVAL 10 DAY + INTERVAL 21 HOUR;
+    - game state is updated to next event (start/wipe)
 
 Pre-apocalypse (start/wipe):
 - 10 days before the asteroid hit
@@ -30,8 +30,8 @@ Pre-apocalypse (start/wipe):
 - registrations are open
 - asteroid hit date is set in db
 - players can act on Earth or launch rocket and continue in space
-- one-time event is set in db to asteroid hit date when:
-    - new one-time event is created for end date
+- event is set in db to asteroid hit date when:
+    - game state is updated to next event (asteroid hit)
 
 Post-apocalypse (asteroid hit):
 - there is no Earth any more
@@ -39,10 +39,10 @@ Post-apocalypse (asteroid hit):
 - 7 days before everyone runs out of fuel
 - end date is set in db
 - everyone can see end date
-- registration is not possible, unregistered players can only see end date
-- rockets who land on planet, end up in hall of fame
-- one-time event is set in db to asteroid hit date when:
-    - new one-time event is created for start date
+- players who register now can only play some secondary roles like attacking other players rockets or so
+- rockets who land on planet, end up in hall of fame (news section)
+- event is set in db to asteroid hit date when:
+    - game state is updated to next event (end game)
 
 
 ## Player creation
@@ -78,7 +78,7 @@ Post-apocalypse (asteroid hit):
 
 game_state:
 - state: pre-apocalypse, post-apocalypse, ended
-- next_date (server reset, asteroid hit, end)
+- next_date (reset, asteroid hit, end)
 
 player:
 - name
@@ -113,7 +113,7 @@ rocket:
 - fuel
 - food
 - weapons
-- state: building, loading, launched, landed
+- state: 0 - building, 1 - loading, 2 - launched, 3 - landed
 
 chat:
 - id
@@ -121,7 +121,7 @@ chat:
 - player
 - message
 
-hall_of_fame:
+news:
 - id
 - description (e.g.: "Rocket Kviki landed on planet Holulu with WishFish, Robi and Juli")
 - date
@@ -132,9 +132,10 @@ hall_of_fame:
 
 ### Shelter
 	- show story
-	- show hall of fame (rockets successfully landed; with crew)
+	- show news (rockets successfully landed, with crew; other news possible)
 	- show/manage inventory, drop items
-	- button to go to search page
+        - global chat
+	- button to go to wilderness page
 	- button to go to rocket page
 ### Wilderness
 	- show health
@@ -159,9 +160,9 @@ hall_of_fame:
 		- members management, accept, propote, demote, kick (role dependant)
 		- disband site (role dependant)
 		- leave rocket (role dependant, all except commander)
-		- show chat (with log (log is full line), who did what)
-	- button to go to search page
+		- show rocket chat (with log (log is full line), who did what)
 	- button to go to shelter page
+	- button to go to wilderness page
 
 ## When is space
 
