@@ -1,4 +1,4 @@
-- napraviti raketu, puniti ju, pridružiti se, lansirati ju
+- creating rocket, fueling it, joining, listing, launch...
 - add rocket picture (reveals as it is being built)
 - chat (rocket)
 - fight in the wilderness
