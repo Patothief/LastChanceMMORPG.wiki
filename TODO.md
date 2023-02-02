@@ -1,15 +1,14 @@
 - napraviti raketu, puniti ju, pridružiti se, lansirati ju
-- dodati sliku rakete
-- priča odvojena sa UI-ja
-- odbrojavanje do udara
+- add rocket picture (reveals as it is being built)
 - chat (rocket)
-
-- borba na zemlji kod traženja
-- još stvari za naći
-- let
+- fight in the wilderness
+- find other stuff
+- rocket flight
 - android app
 
 
 FINISHED
 - add SQLs to github
 - global chat
+- separate story from stats
+- asteroid hit countdown
