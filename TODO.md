@@ -5,7 +5,7 @@
 - find other stuff
 - rocket flight
 - android app
-
+- multi-language admin chat messages
 
 FINISHED
 - move rocket build to jQuery
