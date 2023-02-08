@@ -1,4 +1,3 @@
-- BUG: chat overflow
 - rocket launch
 - everything costs actions, extract actions to top of gui
 - fight in the wilderness
@@ -8,6 +7,7 @@
 - multi-language admin chat messages
 
 FINISHED
+- BUG: chat overflow
 - move rocket build to jQuery
 - add rocket picture (reveals as it is being built)
 - creating rocket, fueling it, joining, listing,
