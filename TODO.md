@@ -1,7 +1,10 @@
-- rocket launch
-- everything costs actions, extract actions to top of gui
 - fight in the wilderness
+- crew roles
+- rocket launch
 - rocket flight
+- everything costs actions, extract actions to top of gui
+
+MAYBE
 - android app
 - multi-language admin chat messages
 
