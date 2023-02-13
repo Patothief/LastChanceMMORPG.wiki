@@ -41,7 +41,7 @@ Post-apocalypse (asteroid hit):
 - everyone can see end date
 - players who register now can only play some secondary roles like attacking other players rockets or so
 - rockets who land on planet, end up in hall of fame (news section)
-- event is set in db to asteroid hit date when:
+- event is set in db to fuel-out date when:
     - game state is updated to next event (end game)
 
 
