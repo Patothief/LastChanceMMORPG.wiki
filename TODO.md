@@ -1,6 +1,5 @@
 - fight in the wilderness
 - crew roles
-- rocket launch
 - rocket flight
 - everything costs actions, extract actions to top of gui
 
@@ -9,6 +8,7 @@ MAYBE
 - multi-language admin chat messages
 
 FINISHED
+- rocket launch
 - find other stuff
 - BUG: chat overflow
 - move rocket build to jQuery
