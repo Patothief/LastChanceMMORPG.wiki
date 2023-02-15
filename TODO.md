@@ -1,3 +1,4 @@
+- rename "food" to "medicine"
 - fight in the wilderness
 - crew roles
 - rocket flight
